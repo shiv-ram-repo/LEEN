@@ -165,3 +165,10 @@ single source of truth for all reported numbers.
 ## 8. Citation
 
 If you use this code, please cite the LEEN manuscript.
+@article{shivram2026leen,
+  title={LEEN: local equivariant energy networks with evolution-guided structural reasoning for protein stability prediction},
+  author={Shivram, A and Chivukula, Aneesh Sreevallabh and Gupta, Manik and Chowdhury, Sourav},
+  journal={BMC Bioinformatics},
+  year={2026},
+  publisher={Springer}
+}
